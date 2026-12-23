@@ -22,10 +22,12 @@ I work across business analysis and software delivery. I gather requirements, tu
 ## Selected work
 
 ### Travel operations platform
-A workspace for itineraries, costing, CRM, and finance.
+A workspace for itineraries, costing, CRM, inbox, and finance.
 
 - Built and updated quote-scoped charges, package renaming, costing sheets, and trip pricing.
-- Worked on itinerary saving, inbox permissions, email configuration, and image uploads.
+- Worked on the shared inbox, including channel connections, connection health, team assignment, and inbox permissions.
+- Added spam filtering and moderation, including spam classification, unsolicited broadcast detection, and a channel spam purge job.
+- Worked on itinerary saving, email configuration, inbound email addresses, and image uploads.
 - Improved accounting access and end-to-end coverage for the trip editor.
 - **Stack:** TypeScript, React, Vite, Hono, Drizzle ORM, PostgreSQL, BullMQ, Redis, Turborepo
 - **Live:** [columbus.onl](https://columbus.onl)
