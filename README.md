@@ -2,9 +2,14 @@
 
 ERP Business Analyst and Software Engineer based in Sri Lanka.
 
-I gather business requirements, explain solutions clearly, and build the web and ERP features that follow from them. Most of my recent delivery work is with [Ellexis Technologies](https://github.com/ellexistech), across travel, fitness, solar, hospitality, and finance systems.
+I work across business analysis and software delivery. I gather requirements, turn them into clear workflows, and build the web and ERP features that support them. My experience includes travel operations, membership systems, solar project tracking, hospitality content, and finance tools.
 
-Currently an ERP Business Analyst at Ceylon Travelex (Pvt) Ltd.
+## What I do
+
+- Translate business processes into practical system requirements
+- Build and improve web applications and ERP workflows
+- Work on pricing, costing, CRM, invoicing, reporting, and member management features
+- Test changes and fix issues found in day-to-day use
 
 ## Stack
 
@@ -14,38 +19,38 @@ Currently an ERP Business Analyst at Ceylon Travelex (Pvt) Ltd.
 - **Data:** PostgreSQL, Neon, Drizzle ORM, MariaDB, Redis, BullMQ, Firebase
 - **Tools:** Git, GitHub, pnpm, Turborepo, Frappe Cloud, Vercel, Playwright, Postman, Figma
 
-## Selected projects
+## Selected work
 
-### Columbus
-Production travel operations workspace for itineraries, costing, CRM, and finance.
+### Travel operations platform
+A workspace for itineraries, costing, CRM, and finance.
 
-- Built and updated quote-scoped charges, package renaming, costing combination sheets, and trip pricing, including round-off currency handling.
-- Worked on itinerary save issues, inbox permissions and spam handling, email configuration, and image uploads, including AVIF support and metadata stripping.
-- Fixed accounting access for company default accounts and improved end-to-end coverage for the trip editor.
+- Built and updated quote-scoped charges, package renaming, costing sheets, and trip pricing.
+- Worked on itinerary saving, inbox permissions, email configuration, and image uploads.
+- Improved accounting access and end-to-end coverage for the trip editor.
 - **Stack:** TypeScript, React, Vite, Hono, Drizzle ORM, PostgreSQL, BullMQ, Redis, Turborepo
 - **Live:** [columbus.onl](https://columbus.onl)
 
-### Adrenaline Rush
-Gym website, member portal, and ERP.
+### Gym website and membership system
+A public gym website with member onboarding and membership administration.
 
-- On the website, added a promos page, announcement banner, pricing updates including expat rates, and navigation, loader, and mobile-menu improvements.
-- On the ERP, updated membership, gym subscription, booking, roster, and invoice configuration, and removed replaced DocTypes after those workflows were consolidated.
+- Added a promos page, announcement banner, pricing updates, and navigation improvements.
+- Updated membership, subscription, booking, roster, and invoice workflows in the ERP.
 - **Stack:** Next.js, React, TypeScript, Tailwind CSS, Frappe, ERPNext, Python
 - **Live:** [adrenalinerush.lk](https://adrenalinerush.lk)
 
-### Solar Joint
-Custom solar ERP for project delivery, component records, and financial projections.
+### Solar project ERP
+A system for solar project delivery, component records, and financial projections.
 
-- Updated solar project fields for entity selection, consumption summaries, and engineer assignment.
-- Refactored financial calculations for capital investment, loan instalments, savings, and related project figures.
+- Updated project fields for entity selection, consumption summaries, and engineer assignment.
+- Refactored calculations for capital investment, loan instalments, and savings.
 - **Stack:** Frappe Framework, ERPNext, Python, JavaScript, MariaDB
 
-## Other Ellexis contributions
+### Finance tools
+- Added tax invoice numbering and print formats, payable aging reports, withholding tax certificates, and sales invoice restoration.
 
-- **Finance Dept:** Sri Lanka tax invoice numbering and print format, payable aging report, WHT certificates, cost centre handling, and sales invoice restoration.
-- **Ceylon Luxe:** Hotel collection DocType and APIs, plus blogger and blog post category, sorting, and pagination updates. Live site: [ceylon.luxe](https://ceylon.luxe)
-
-Client project code is private. Public links above are the live sites only.
+### Hospitality website
+- Added hotel collection management, plus blog category, sorting, and pagination updates.
+- **Live:** [ceylon.luxe](https://ceylon.luxe)
 
 ## Contact
 
