@@ -43,9 +43,7 @@ Custom solar ERP for project delivery, component records, and financial projecti
 ## Other Ellexis contributions
 
 - **Finance Dept:** Sri Lanka tax invoice numbering and print format, payable aging report, WHT certificates, cost centre handling, and sales invoice restoration.
-- **Columbus Frappe:** Payable list balances, fund transfer attachments, receiver bank copy actions, and supplier group setup.
 - **Ceylon Luxe:** Hotel collection DocType and APIs, plus blogger and blog post category, sorting, and pagination updates. Live site: [ceylon.luxe](https://ceylon.luxe)
-- **Marvel:** Inventory date picker and internal export menu. Live site: [themarvelsrilanka.com](https://www.themarvelsrilanka.com)
 
 Client project code is private. Public links above are the live sites only.
 
