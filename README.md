@@ -2,7 +2,7 @@
 
 ERP Business Analyst and Software Engineer based in Sri Lanka.
 
-I work across business analysis and software delivery. I gather requirements, turn them into clear workflows, and build the web and ERP features that support them. My experience includes travel operations, membership systems, solar project tracking, hospitality content, and finance tools.
+I work across business analysis and software delivery. I gather requirements, turn them into clear workflows, and build the web and ERP features that support them. My experience includes travel operations, membership systems, solar project tracking, and finance tools.
 
 ## What I do
 
@@ -48,11 +48,15 @@ A system for solar project delivery, component records, and financial projection
 - **Stack:** Frappe Framework, ERPNext, Python, JavaScript, MariaDB
 
 ### Finance tools
-- Added tax invoice numbering and print formats, payable aging reports, withholding tax certificates, and sales invoice restoration.
+Payables, fund transfers, tax invoices, reminders, and finance reports.
 
-### Hospitality website
-- Added hotel collection management, plus blog category, sorting, and pagination updates.
-- **Live:** [ceylon.luxe](https://ceylon.luxe)
+- Built payable list workflows, including approve and reject actions, rejected-payable filters, payable age, selected balance totals, invoice-number checks, and sidebar comments.
+- Added a payable aging report with date, company, status, and paid or overpaid filters.
+- Worked on fund transfers, including sticky list columns, invoice numbers, receiver bank copy actions, tax invoice fields, and cost centre handling.
+- Added Sri Lanka tax invoice numbering, company sequences, sales invoice fields, and print formats.
+- Implemented withholding tax certificates, company certificate sequences, and reminders for certificates due soon.
+- Built finance reminders with days-to-go display, repeated reminder tracking, and email report formatting.
+- Added sales invoice restoration from cancelled back to draft, with ledger cleanup.
 
 ## Contact
 
