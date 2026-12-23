@@ -2,7 +2,7 @@
 
 ERP Business Analyst and Software Engineer based in Sri Lanka.
 
-I gather business requirements, explain solutions clearly, and build the web and ERP features that follow from them. My work covers travel, fitness, solar, and finance operations, from process analysis through to delivery.
+I gather business requirements, explain solutions clearly, and build the web and ERP features that follow from them. Most of my recent delivery work is with [Ellexis Technologies](https://github.com/ellexistech), across travel, fitness, solar, hospitality, and finance systems.
 
 Currently an ERP Business Analyst at Ceylon Travelex (Pvt) Ltd.
 
@@ -17,29 +17,37 @@ Currently an ERP Business Analyst at Ceylon Travelex (Pvt) Ltd.
 ## Selected projects
 
 ### Columbus
-Production travel operations ERP for itineraries, costing, CRM, and finance.
+Production travel operations workspace for itineraries, costing, CRM, and finance.
 
-- Built full-stack features for travel pricing, quote charges, costing-to-revenue workflows, inquiry ownership, and CRM inbox operations.
-- Added accounting views for payment entries, credit and debit notes, aging, bank reconciliation, and general-ledger links.
+- Built and updated quote-scoped charges, package renaming, costing combination sheets, and trip pricing, including round-off currency handling.
+- Worked on itinerary save issues, inbox permissions and spam handling, email configuration, and image uploads, including AVIF support and metadata stripping.
+- Fixed accounting access for company default accounts and improved end-to-end coverage for the trip editor.
 - **Stack:** TypeScript, React, Vite, Hono, Drizzle ORM, PostgreSQL, BullMQ, Redis, Turborepo
 - **Live:** [columbus.onl](https://columbus.onl)
+
+### Adrenaline Rush
+Gym website, member portal, and ERP.
+
+- On the website, added a promos page, announcement banner, pricing updates including expat rates, and navigation, loader, and mobile-menu improvements.
+- On the ERP, updated membership, gym subscription, booking, roster, and invoice configuration, and removed replaced DocTypes after those workflows were consolidated.
+- **Stack:** Next.js, React, TypeScript, Tailwind CSS, Frappe, ERPNext, Python
+- **Live:** [adrenalinerush.lk](https://adrenalinerush.lk)
 
 ### Solar Joint
 Custom solar ERP for project delivery, component records, and financial projections.
 
-- Created DocTypes for solar projects, operation sheets, component entries, savings projections, and consumption or export data.
-- Implemented calculations for capital investment, loan instalments, savings, and payback period.
+- Updated solar project fields for entity selection, consumption summaries, and engineer assignment.
+- Refactored financial calculations for capital investment, loan instalments, savings, and related project figures.
 - **Stack:** Frappe Framework, ERPNext, Python, JavaScript, MariaDB
 
-### Adrenaline Rush
-Gym ERP and member web portal.
+## Other Ellexis contributions
 
-- Contributed to QR-based member onboarding and membership administration.
-- Enhanced ERP workflows for payment entry, membership expiry, inactive-member reporting, and paid sales invoice summaries.
-- **Stack:** Frappe, ERPNext, Python, Next.js, React, TypeScript, Tailwind CSS
-- **Live:** [adrenalinerush.lk](https://adrenalinerush.lk)
+- **Finance Dept:** Sri Lanka tax invoice numbering and print format, payable aging report, WHT certificates, cost centre handling, and sales invoice restoration.
+- **Columbus Frappe:** Payable list balances, fund transfer attachments, receiver bank copy actions, and supplier group setup.
+- **Ceylon Luxe:** Hotel collection DocType and APIs, plus blogger and blog post category, sorting, and pagination updates. Live site: [ceylon.luxe](https://ceylon.luxe)
+- **Marvel:** Inventory date picker and internal export menu. Live site: [themarvelsrilanka.com](https://www.themarvelsrilanka.com)
 
-Client project code is private. The live sites above are public.
+Client project code is private. Public links above are the live sites only.
 
 ## Contact
 
